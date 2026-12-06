@@ -1,0 +1,14 @@
+
+{
+  "expo": {
+    "name": "iOS 15 Simulator",
+    "slug": "ios-15-simulator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mikhail.ios15simulator"
+    }
+  }
+}
